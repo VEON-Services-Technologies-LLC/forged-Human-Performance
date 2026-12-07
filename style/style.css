@@ -665,9 +665,10 @@ html {
 
 button.cta-coming-soon {
   border: none;
-  cursor: not-allowed;
+  cursor: default;
   font-family: inherit;
   opacity: 1;
+  pointer-events: none;
 }
 
 button.service-card-cta.cta-coming-soon,
@@ -689,7 +690,7 @@ button.cta-coming-soon:disabled:hover {
   -webkit-text-fill-color: #ffffff;
   transform: none;
   box-shadow: none;
-  cursor: not-allowed;
+  cursor: default;
 }
 
 .product-hero.youth-hero {

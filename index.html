@@ -19,14 +19,58 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Forged Human Performance",
-        "url": "https://forgedhp.com",
-        "logo": "https://forgedhp.com/assets/imgs/branding/whiteMainLogo.svg",
-        "sameAs": [
-          "https://www.facebook.com/ForgedHumanPerformance",
-          "https://www.instagram.com/forged.hp/",
-          "https://www.youtube.com/@forgedhumanperformance44"
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://forgedhp.com/#organization",
+            "name": "Forged Human Performance",
+            "alternateName": "ForgedHP",
+            "url": "https://forgedhp.com",
+            "logo": "https://forgedhp.com/assets/imgs/branding/whiteMainLogo.svg",
+            "email": "matt@forgedhp.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "United States"
+            },
+            "description": "Forged Human Performance provides performance coaching in strength, nutrition, and mindset for men and women.",
+            "sameAs": [
+              "https://www.facebook.com/ForgedHumanPerformance",
+              "https://www.instagram.com/forged.hp/",
+              "https://www.youtube.com/@forgedhumanperformance44"
+            ]
+          },
+          {
+            "@type": "Service",
+            "name": "Forged Pro Membership",
+            "serviceType": "Performance coaching",
+            "provider": { "@id": "https://forgedhp.com/#organization" },
+            "url": "https://forgedhp.com/forged-pro-membership.html",
+            "description": "Live training tracks, mission-specific programs, in-app nutrition tracking, mindset courses, and a connected community."
+          },
+          {
+            "@type": "Service",
+            "name": "Personal Fitness and Nutrition Program",
+            "serviceType": "Fitness and nutrition coaching",
+            "provider": { "@id": "https://forgedhp.com/#organization" },
+            "url": "https://forgedhp.com/personal-fitness-and-nutrition.html",
+            "description": "A tailored fitness and nutrition plan with ongoing guidance, accountability, and support."
+          },
+          {
+            "@type": "Service",
+            "name": "One on One Performance Coaching",
+            "serviceType": "Performance coaching",
+            "provider": { "@id": "https://forgedhp.com/#organization" },
+            "url": "https://forgedhp.com/one-on-one-coaching.html",
+            "description": "A dedicated coach and a custom strategy for body, mind, and lifestyle."
+          },
+          {
+            "@type": "Service",
+            "name": "Youth Training",
+            "serviceType": "Youth performance training",
+            "provider": { "@id": "https://forgedhp.com/#organization" },
+            "url": "https://forgedhp.com/youth.html",
+            "description": "Youth Training Fundamentals (ages 7-11), Youth Training Learn to Train, and Youth Training Train to Perform (15+)."
+          }
         ]
       }
     </script>
@@ -149,9 +193,7 @@
             <a href="#services" class="nav-link">SERVICES</a>
             <a href="./resources.html" class="nav-link">RESOURCES</a>
           </nav>
-          <a
-            href="./forged-pro-membership.html?utm_source=website&utm_medium=homepage&utm_campaign=forged-pro&utm_content=nav"
-            class="main-CTA"
+          <a href="./forged-pro-membership.html" class="main-CTA"
             >JOIN FORGED PRO</a
           >
         </div>
@@ -169,10 +211,8 @@
             Transform yourself with performance coaching—so you can rise above
             challenges and achieve your highest potential.
           </h4>
-          <a
-            href="./forged-pro-membership.html?utm_source=website&utm_medium=homepage&utm_campaign=forged-pro&utm_content=hero"
-            class="main-cta-primary"
-            >JOIN FORGED PRO</a
+          <a href="./forged-pro-membership.html" class="main-cta-primary"
+            >BECOME A PRO MEMBER</a
           >
         </section>
         <section class="features-bar">
@@ -224,8 +264,9 @@
 
       <div class="section-cta">
         <h3>
-          Forged Human Performance gives you the tools, strategies, and support
-          to get past these roadblocks.
+          With Forged Human Performance, you'll get the tools, strategies, and
+          support to conquer these challenges—so you can unlock your best self
+          in body and mind.
         </h3>
         <p>Ready to break through?</p>
         <a
@@ -310,6 +351,7 @@
                 class="service-card-cta cta-coming-soon"
                 disabled
                 aria-disabled="true"
+                tabindex="-1"
               >
                 Coming soon
               </button>
@@ -323,12 +365,11 @@
           <div class="service-card-content">
             <div class="service-card-title">
               <span>Youth Training</span>
-              <span class="service-card-price">[PLACEHOLDER]</span>
             </div>
             <p class="service-card-description">
+              Forged Human Performance offers three youth training programs:
               Youth Training Fundamentals (ages 7–11), Youth Training Learn to
               Train, and Youth Training Train to Perform (15+).
-              [PLACEHOLDER] Program details.
             </p>
             <div class="service-card-cta-container">
               <a
@@ -383,6 +424,13 @@
           </p>
         </div>
       </div>
+    </section>
+    <section class="divider-section">
+      <img
+        src="./assets/imgs/backgrounds/div5.jpg"
+        alt="Athlete training"
+        class="divider-image"
+      />
     </section>
     <section class="testimonials-section">
       <div class="testimonials-header">
@@ -537,44 +585,22 @@
         <h2 class="all-caps-style">
           Reaching your highest level of performance isn't easy
         </h2>
-        <h3>You don't have to do it all on your own.</h3>
         <div class="text-body">
           <p>
-            The truth is, even the most driven individuals face setbacks,
-            self-doubt, and plateaus that can feel impossible to overcome
-            without the right support. You might be putting in the hours,
-            reading all the books, and pushing your limits, but still find
-            yourself stuck, frustrated, or unsure of what to do next.
+            Forged Human Performance is a performance coaching company, based in
+            the United States, for men and women who want to build strength,
+            nutrition habits, and mindset.
           </p>
           <p>
-            At Forged Human Performance, we understand the challenges that come
-            with striving for greatness—whether you're an athlete, a leader, or
-            someone simply committed to personal growth. Our proven coaching
-            methods are designed to help you break through barriers, build
-            unshakable mental toughness, and develop the resilience needed to
-            thrive in every area of your life.
+            Coaching serves athletes, leaders, and anyone committed to personal
+            growth and the pursuit of peak performance.
           </p>
           <p>
-            Imagine what you could achieve with a coach in your corner—someone
-            who's walked this path, who knows how to unlock your full potential,
-            and who's committed to your success every step of the way. From
-            mastering your mindset to optimizing your body, nutrition, and
-            recovery, we're here to give you the strategies, accountability, and
-            community you need to become the best version of yourself.
-          </p>
-          <p>
-            Don't let another day go by feeling stuck or overwhelmed. The path
-            to peak performance is closer than you think—all it takes is the
-            courage to take that first step.
+            You do not have to do it alone. Join Forged Pro for training,
+            nutrition guidance, and a community that supports consistent progress.
           </p>
         </div>
         <div class="text-cta">
-          <p class="cta-question">
-            <strong
-              >Ready to take the first step? Join Forged Pro and start your
-              path to peak performance.</strong
-            >
-          </p>
           <a
             href="./forged-pro-membership.html?utm_source=website&utm_medium=homepage&utm_campaign=forged-pro&utm_content=closing"
             class="main-cta-primary"
