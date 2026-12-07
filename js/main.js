@@ -6,13 +6,13 @@ function loadFonts() {
     newake: document.createElement("span"),
   };
 
+  testElements.avenir.className = "font-probe";
   testElements.avenir.style.fontFamily = "Avenir";
   testElements.avenir.style.fontWeight = "300";
-  testElements.avenir.style.visibility = "hidden";
   testElements.avenir.textContent = "A";
 
+  testElements.newake.className = "font-probe";
   testElements.newake.style.fontFamily = "Newake";
-  testElements.newake.style.visibility = "hidden";
   testElements.newake.textContent = "N";
 
   document.body.appendChild(testElements.avenir);
