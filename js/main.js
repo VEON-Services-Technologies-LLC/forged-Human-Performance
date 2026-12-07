@@ -79,6 +79,10 @@ document.addEventListener("DOMContentLoaded", function () {
   const nextBtn = document.getElementById("nextBtn");
   const cards = document.querySelectorAll(".testimonial-card");
 
+  if (!track || !dotsContainer || !prevBtn || !nextBtn || !cards.length) {
+    return;
+  }
+
   // Clone cards for infinite loop
   const cloneCards = () => {
     cards.forEach((card) => {
@@ -241,6 +245,8 @@ document.addEventListener("DOMContentLoaded", function () {
   const overlay = document.querySelector(".form-popup-overlay");
   const closeBtn = document.querySelector(".close-popup-btn");
   const formIframe = document.getElementById("lead-magnet-iframe");
+
+  if (!popupContainer) return;
 
   function adjustPopupContent() {
     if (formIframe && popupContainer.style.display === "block") {

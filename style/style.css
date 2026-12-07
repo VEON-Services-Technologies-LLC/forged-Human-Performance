@@ -541,6 +541,8 @@ html {
   background: rgba(212, 152, 41, 0.1);
   padding: 0.5rem 1.5rem;
   border-radius: 3rem;
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 
 .service-card-description {
@@ -628,6 +630,93 @@ html {
 
   .service-card-price {
     align-self: flex-start;
+  }
+}
+
+/* Youth entry under the three adult programs */
+.services-youth {
+  max-width: 120rem;
+  margin: 3rem auto 0;
+}
+
+.services-youth .service-card-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(22rem, 28rem);
+  column-gap: 3rem;
+  row-gap: 1rem;
+  align-items: center;
+}
+
+.services-youth .service-card-title {
+  margin-bottom: 0;
+}
+
+.services-youth .service-card-description {
+  margin: 0;
+}
+
+.services-youth .service-card-cta-container {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+button.cta-coming-soon {
+  border: none;
+  cursor: not-allowed;
+  font-family: inherit;
+  opacity: 1;
+}
+
+button.service-card-cta.cta-coming-soon,
+button.main-cta-primary.cta-coming-soon {
+  background-color: #6d7682;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff;
+}
+
+button.service-card-cta.cta-coming-soon {
+  width: 100%;
+}
+
+button.cta-coming-soon:hover,
+button.cta-coming-soon:disabled,
+button.cta-coming-soon:disabled:hover {
+  background-color: #6d7682;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff;
+  transform: none;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.product-hero.youth-hero {
+  background:
+    linear-gradient(rgba(12, 53, 90, 0.84), rgba(12, 53, 90, 0.84)),
+    url("../assets/imgs/backgrounds/youth-performance.jpg") center/cover;
+}
+
+.youth-card-image {
+  width: 100%;
+  height: 18rem;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 48rem) {
+  .services-youth .service-card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .services-youth .service-card-cta-container {
+    width: 100%;
+    margin-top: auto;
+    padding-top: 2rem;
+    border-top: 0.1rem solid rgba(0, 0, 0, 0.05);
   }
 }
 
