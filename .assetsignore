@@ -1,0 +1,8 @@
+.git
+.DS_Store
+**/.DS_Store
+wrangler.jsonc
+README.md
+product-template-usage.txt
+functions
+node_modules
