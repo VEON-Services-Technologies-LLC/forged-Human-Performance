@@ -536,7 +536,7 @@ html {
 
 .service-card-price {
   font-size: 1.8rem;
-  color: #d49829;
+  color: #7a560e;
   font-weight: 600;
   background: rgba(212, 152, 41, 0.1);
   padding: 0.5rem 1.5rem;
@@ -696,7 +696,11 @@ button.cta-coming-soon:disabled:hover {
 .product-hero.youth-hero {
   background:
     linear-gradient(rgba(12, 53, 90, 0.84), rgba(12, 53, 90, 0.84)),
-    url("../assets/imgs/backgrounds/youth-performance.jpg") center/cover;
+    image-set(
+      url("../assets/imgs/backgrounds/youth-performance.webp") type("image/webp"),
+      url("../assets/imgs/backgrounds/youth-performance.jpg") type("image/jpeg")
+    )
+    center/cover;
 }
 
 .youth-card-image {
@@ -1016,7 +1020,7 @@ button.cta-coming-soon:disabled:hover {
 .testimonial-author {
   font-size: 1.6rem;
   font-weight: 600;
-  color: #d49829;
+  color: #f2d48a;
   text-align: right;
 }
 
@@ -1134,7 +1138,7 @@ button.cta-coming-soon:disabled:hover {
   background: #d49829;
 }
 
-.process-header h4 {
+.process-header h3 {
   font-size: 1.8rem;
   color: #555;
   line-height: 1.6;
@@ -1226,7 +1230,7 @@ button.cta-coming-soon:disabled:hover {
     font-size: 2.8rem;
   }
 
-  .process-header h4 {
+  .process-header h3 {
     font-size: 1.6rem;
   }
 

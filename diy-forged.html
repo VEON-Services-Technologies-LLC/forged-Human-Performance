@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta charset="UTF-8" />
     <!-- Google tag (gtag.js) -->
     <script
       async
@@ -30,13 +31,10 @@
         ]
       }
     </script>
-
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Forged Human Performance provides performance coaching to help you achieve peak mental and physical performance. Join our community or work with our expert coaches to unlock your potential."
+      content="DIY Mastering the Mind Course. Forged Human Performance."
     />
 
     <!-- Facebook/WhatsApp/LinkedIn -->
@@ -52,7 +50,7 @@
       property="og:image"
       content="https://forgedhp.com/assets/imgs/branding/socialPreview.png"
     />
-    <meta property="og:url" content="https://forgedhp.com" />
+    <meta property="og:url" content="https://forgedhp.com/diy-forged.html" />
     <meta property="og:type" content="website" />
 
     <!-- Twitter -->
@@ -72,10 +70,10 @@
 
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self' https://www.googletagmanager.com https://official.forgedhp.com https://cdnjs.cloudflare.com"
+      content="default-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://official.forgedhp.com https://cdnjs.cloudflare.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://official.forgedhp.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://official.forgedhp.com; frame-src https://official.forgedhp.com https://www.googletagmanager.com"
     />
 
-    <link rel="canonical" href="https://forgedhp.com" />
+    <link rel="canonical" href="https://forgedhp.com/diy-forged.html" />
     <link
       rel="icon"
       href="./assets/imgs/branding/favicon.ico"
@@ -105,6 +103,26 @@
       crossorigin
     />
     <title>DIY Mastering the Mind Course | Forged Human Performance</title>
+      <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://forgedhp.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "DIY Mastering the Mind Course",
+      "item": "https://forgedhp.com/diy-forged.html"
+    }
+  ]
+}
+    </script>
   </head>
   <body>
     <header>
@@ -114,7 +132,7 @@
             <img
               src="./assets/imgs/branding/whiteMainLogo.svg"
               alt="Forged HP Logo - Performance Coaching"
-            />
+            / decoding="async">
           </a>
         </div>
 
@@ -131,7 +149,7 @@
           >
         </div>
 
-        <button class="hamburger" id="hamburger">
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
           <i class="fas fa-bars"></i>
         </button>
       </section>
@@ -163,20 +181,20 @@
                 id="mainProductImage"
                 loading="eager"
                 fetchpriority="high"
-              />
+               width="2560" height="1440" decoding="async" />
             </div>
             <!-- <div class="thumbnail-grid">
               <div class="thumbnail active" data-fullsize="./assets/imgs/products/product-main.webp">
-                <img src="./assets/imgs/backgrounds/Forged Pro Thumbnail.png" alt="Product thumbnail 1">
+                <picture><source srcset="assets/imgs/backgrounds/Forged Pro Thumbnail.webp" type="image/webp" /><img src="./assets/imgs/backgrounds/Forged Pro Thumbnail.png" alt="Product thumbnail 1" width="1280" height="720" loading="lazy" decoding="async"></picture>
               </div>
               <div class="thumbnail" data-fullsize="./assets/imgs/products/product-alt1.webp">
-                <img src="./assets/imgs/products/product-thumb2.webp" alt="Product thumbnail 2">
+                <img src="./assets/imgs/products/product-thumb2.webp" alt="Product thumbnail 2" loading="lazy" decoding="async">
               </div>
               <div class="thumbnail" data-fullsize="./assets/imgs/products/product-alt2.webp">
-                <img src="./assets/imgs/products/product-thumb3.webp" alt="Product thumbnail 3">
+                <img src="./assets/imgs/products/product-thumb3.webp" alt="Product thumbnail 3" loading="lazy" decoding="async">
               </div>
               <div class="thumbnail" data-fullsize="./assets/imgs/products/product-alt3.webp">
-                <img src="./assets/imgs/products/product-thumb4.webp" alt="Product thumbnail 4">
+                <img src="./assets/imgs/products/product-thumb4.webp" alt="Product thumbnail 4" loading="lazy" decoding="async">
               </div>
             </div> -->
           </div>
@@ -305,7 +323,7 @@
             src="./assets/imgs/branding/whiteMainLogo.svg"
             alt="Forged HP Logo"
             class="footer-logo"
-          />
+          / decoding="async">
           <p class="footer-description">
             ForgedHP is a human performance company committed to forging
             mentally and physically stronger men and women.
@@ -314,7 +332,7 @@
 
         <!-- Column 2: Resources -->
         <div class="footer-column-2">
-          <h4 class="footer-subheading">Free Resources</h4>
+          <h3 class="footer-subheading">Free Resources</h3>
           <a href="./fat-loss-calculator.html" class="footer-link"
             >Fat Loss Calculator</a
           >
@@ -422,7 +440,7 @@
       </div>
     </footer>
 
-    <script src="./js/main.js"></script>
+    <script defer src="./js/main.js"></script>
     <script>
       // Product image gallery functionality
       document.addEventListener("DOMContentLoaded", function () {
