@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta charset="UTF-8" />
     <meta name="robots" content="noindex, nofollow" />
-
     <!-- Google tag (gtag.js) -->
     <script
       async
@@ -76,8 +76,6 @@
         ]
       }
     </script>
-
-    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
@@ -122,7 +120,7 @@
 
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self' https://www.googletagmanager.com https://official.forgedhp.com https://cdnjs.cloudflare.com"
+      content="default-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://official.forgedhp.com https://cdnjs.cloudflare.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://official.forgedhp.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://official.forgedhp.com; frame-src https://official.forgedhp.com https://www.googletagmanager.com"
     />
 
     <link rel="canonical" href="https://forgedhp.com" />
@@ -175,6 +173,7 @@
       }
     </style>
     <title>Forged Human Performance</title>
+      <link rel="preload" href="./assets/imgs/backgrounds/heroBG.webp" as="image" type="image/webp" />
   </head>
   <body>
     <header>
@@ -184,7 +183,7 @@
             <img
               src="./assets/imgs/branding/whiteMainLogo.svg"
               alt="Forged HP Logo - Performance Coaching"
-            />
+            / decoding="async">
           </a>
         </div>
 
@@ -200,7 +199,7 @@
           >
         </div>
 
-        <button class="hamburger" id="hamburger">
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
           <i class="fas fa-bars"></i>
         </button>
       </section>
@@ -209,10 +208,10 @@
           <h1 class="heading-primary">
             Unlock Peak Performance, Become Your Best Self
           </h1>
-          <h4 class="sub-headline">
+          <h2 class="sub-headline">
             Transform yourself with performance coaching, so you can rise above
             challenges and achieve your highest potential.
-          </h4>
+          </h2>
           <a href="./forged-pro-membership.html" class="main-cta-primary"
             >BECOME A PRO MEMBER</a
           >
@@ -230,10 +229,10 @@
         <h2 class="all-caps-style">
           Pursuing next level performance is tough when you try to go it alone.
         </h2>
-        <h4 class="global-headline">
+        <h3 class="global-headline">
           Without expert guidance, you risk falling into one of the 6 common
           roadblocks to peak performance.
-        </h4>
+        </h3>
       </div>
 
       <div class="benefits-container">
@@ -283,12 +282,12 @@
         src="./assets/imgs/backgrounds/div1.webp"
         alt="Athlete training"
         class="divider-image"
-      />
+       width="1920" height="1080" loading="lazy" decoding="async" />
     </section>
     <section class="services-section" id="services">
       <div class="services-header">
         <h2 class="all-caps-style">HERE’S HOW WE CAN WORK TOGETHER</h2>
-        <h4 class="global-headline">Let’s Get Started!</h4>
+        <h3 class="global-headline">Let’s Get Started!</h3>
       </div>
 
       <div class="services-grid">
@@ -428,7 +427,7 @@
         src="./assets/imgs/backgrounds/div5.jpg"
         alt="Athlete training"
         class="divider-image"
-      />
+       width="1920" height="1080" loading="lazy" decoding="async" />
     </section>
     <section class="testimonials-section">
       <div class="testimonials-header">
@@ -482,12 +481,12 @@
     <section class="process-section">
       <div class="process-header">
         <h2 class="all-caps-style">Your Path to Peak Performance</h2>
-        <h4>
+        <h3>
           With years of experience coaching driven individuals and teams, and a
           proven system for building mental and physical resilience. We'll
           empower you to unlock your full potential, so you can lead yourself
           and others with confidence, energy, and purpose.
-        </h4>
+        </h3>
       </div>
 
       <div class="process-steps">
@@ -576,7 +575,7 @@
         src="./assets/imgs/backgrounds/div3.webp"
         alt="Athlete training"
         class="divider-image"
-      />
+       width="1920" height="1080" loading="lazy" decoding="async" />
     </section>
     <section class="text-section">
       <div class="text-content">
@@ -615,7 +614,7 @@
             src="./assets/imgs/branding/whiteMainLogo.svg"
             alt="Forged HP Logo"
             class="footer-logo"
-          />
+          / decoding="async">
           <p class="footer-description">
             ForgedHP is a human performance company committed to forging
             mentally and physically stronger men and women.
@@ -624,7 +623,7 @@
 
         <!-- Column 2: Resources -->
         <div class="footer-column-2">
-          <h4 class="footer-subheading">Free Resources</h4>
+          <h3 class="footer-subheading">Free Resources</h3>
           <a href="./fat-loss-calculator.html" class="footer-link"
             >Fat Loss Calculator</a
           >

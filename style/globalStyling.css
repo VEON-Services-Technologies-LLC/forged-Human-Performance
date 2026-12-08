@@ -48,7 +48,7 @@ body {
 /* Avenir Light (your base version) */
 @font-face {
   font-family: "Avenir";
-  src: url("../fonts/AvenirLTStd-Light.otf") format("opentype");
+  src: url("../assets/Fonts/AvenirLTStd-Light.otf") format("opentype");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
@@ -57,7 +57,7 @@ body {
 /* Avenir Regular */
 @font-face {
   font-family: "Avenir";
-  src: url("../fonts/AvenirLTStd-Roman.otf") format("opentype");
+  src: url("../assets/Fonts/AvenirLTStd-Roman.otf") format("opentype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -66,7 +66,7 @@ body {
 /* Avenir Medium */
 @font-face {
   font-family: "Avenir";
-  src: url("../fonts/AvenirLTStd-Medium.otf") format("opentype");
+  src: url("../assets/Fonts/AvenirLTStd-Medium.otf") format("opentype");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -75,7 +75,7 @@ body {
 /* Avenir Bold */
 @font-face {
   font-family: "Avenir";
-  src: url("../fonts/AvenirLTStd-Heavy.otf") format("opentype");
+  src: url("../assets/Fonts/AvenirLTStd-Heavy.otf") format("opentype");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -258,7 +258,7 @@ a,
 }
 
 .global-headline {
-  color: #d49829 !important;
+  color: #7a560e !important;
 }
 
 /* Full-width Divider Section */

@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta charset="UTF-8" />
     <meta name="robots" content="noindex, nofollow" />
-
     <!-- Google tag (gtag.js) -->
     <script
       async
@@ -31,8 +31,6 @@
         }
       }
     </script>
-
-    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
@@ -68,7 +66,7 @@
 
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self' https://www.googletagmanager.com https://official.forgedhp.com https://cdnjs.cloudflare.com"
+      content="default-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://official.forgedhp.com https://cdnjs.cloudflare.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://official.forgedhp.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://official.forgedhp.com; frame-src https://official.forgedhp.com https://www.googletagmanager.com"
     />
 
     <link rel="canonical" href="https://forgedhp.com/youth.html" />
@@ -94,6 +92,26 @@
       crossorigin
     />
     <title>Youth Training | Forged Human Performance</title>
+      <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://forgedhp.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Youth Training",
+      "item": "https://forgedhp.com/youth.html"
+    }
+  ]
+}
+    </script>
   </head>
   <body>
     <header>
@@ -103,7 +121,7 @@
             <img
               src="./assets/imgs/branding/whiteMainLogo.svg"
               alt="Forged HP Logo - Performance Coaching"
-            />
+            / decoding="async">
           </a>
         </div>
 
@@ -120,7 +138,7 @@
           >
         </div>
 
-        <button class="hamburger" id="hamburger">
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
           <i class="fas fa-bars"></i>
         </button>
       </section>
@@ -149,18 +167,17 @@
     <section class="services-section" id="youth-programs">
       <div class="services-header">
         <h2 class="all-caps-style">Youth Programs</h2>
-        <h4 class="global-headline">
+        <h3 class="global-headline">
           Fundamentals, Learn to Train, and Train to Perform.
-        </h4>
+        </h3>
       </div>
 
       <div class="services-grid">
         <div class="service-card">
-          <img
-            src="./assets/imgs/backgrounds/youth-performance-fundamentals.jpg"
+          <picture><source srcset="assets/imgs/backgrounds/youth-performance-fundamentals.webp" type="image/webp" /><img src="./assets/imgs/backgrounds/youth-performance-fundamentals.jpg"
             alt="Youth Training Fundamentals"
             class="youth-card-image"
-          />
+           width="1774" height="887" loading="lazy" decoding="async" /></picture>
           <div class="service-card-content">
             <div class="service-card-title">
               <span>Youth Training Fundamentals</span>
@@ -181,11 +198,10 @@
         </div>
 
         <div class="service-card">
-          <img
-            src="./assets/imgs/backgrounds/youth-performance-learn-to-train.jpg"
+          <picture><source srcset="assets/imgs/backgrounds/youth-performance-learn-to-train.webp" type="image/webp" /><img src="./assets/imgs/backgrounds/youth-performance-learn-to-train.jpg"
             alt="Youth Training Learn to Train"
             class="youth-card-image"
-          />
+           width="1774" height="887" loading="lazy" decoding="async" /></picture>
           <div class="service-card-content">
             <div class="service-card-title">
               <span>Youth Training Learn to Train</span>
@@ -205,11 +221,10 @@
         </div>
 
         <div class="service-card">
-          <img
-            src="./assets/imgs/backgrounds/youth-performance-train-to-perform.jpg"
+          <picture><source srcset="assets/imgs/backgrounds/youth-performance-train-to-perform.webp" type="image/webp" /><img src="./assets/imgs/backgrounds/youth-performance-train-to-perform.jpg"
             alt="Youth Training Train to Perform"
             class="youth-card-image"
-          />
+           width="1774" height="887" loading="lazy" decoding="async" /></picture>
           <div class="service-card-content">
             <div class="service-card-title">
               <span>Youth Training Train to Perform</span>
@@ -239,7 +254,7 @@
             src="./assets/imgs/branding/whiteMainLogo.svg"
             alt="Forged HP Logo"
             class="footer-logo"
-          />
+          / decoding="async">
           <p class="footer-description">
             ForgedHP is a human performance company committed to forging
             mentally and physically stronger men and women.
@@ -248,7 +263,7 @@
 
         <!-- Column 2: Resources -->
         <div class="footer-column-2">
-          <h4 class="footer-subheading">Free Resources</h4>
+          <h3 class="footer-subheading">Free Resources</h3>
           <a href="./fat-loss-calculator.html" class="footer-link"
             >Fat Loss Calculator</a
           >
