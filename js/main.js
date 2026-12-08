@@ -6,13 +6,13 @@ function loadFonts() {
     newake: document.createElement("span"),
   };
 
+  testElements.avenir.className = "font-probe";
   testElements.avenir.style.fontFamily = "Avenir";
   testElements.avenir.style.fontWeight = "300";
-  testElements.avenir.style.visibility = "hidden";
   testElements.avenir.textContent = "A";
 
+  testElements.newake.className = "font-probe";
   testElements.newake.style.fontFamily = "Newake";
-  testElements.newake.style.visibility = "hidden";
   testElements.newake.textContent = "N";
 
   document.body.appendChild(testElements.avenir);
@@ -78,6 +78,10 @@ document.addEventListener("DOMContentLoaded", function () {
   const prevBtn = document.getElementById("prevBtn");
   const nextBtn = document.getElementById("nextBtn");
   const cards = document.querySelectorAll(".testimonial-card");
+
+  if (!track || !dotsContainer || !prevBtn || !nextBtn || !cards.length) {
+    return;
+  }
 
   // Clone cards for infinite loop
   const cloneCards = () => {
@@ -241,6 +245,8 @@ document.addEventListener("DOMContentLoaded", function () {
   const overlay = document.querySelector(".form-popup-overlay");
   const closeBtn = document.querySelector(".close-popup-btn");
   const formIframe = document.getElementById("lead-magnet-iframe");
+
+  if (!popupContainer) return;
 
   function adjustPopupContent() {
     if (formIframe && popupContainer.style.display === "block") {

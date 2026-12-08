@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta charset="UTF-8" />
     <!-- Google tag (gtag.js) -->
     <script
       async
@@ -29,13 +30,10 @@
         ]
       }
     </script>
-
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Forged Human Performance provides performance coaching to help you achieve peak mental and physical performance. Join our community or work with our expert coaches to unlock your potential."
+      content="Meet Matt Virnau. Forged Human Performance."
     />
 
     <!-- Facebook/WhatsApp/LinkedIn -->
@@ -51,7 +49,7 @@
       property="og:image"
       content="https://forgedhp.com/assets/imgs/branding/socialPreview.png"
     />
-    <meta property="og:url" content="https://forgedhp.com" />
+    <meta property="og:url" content="https://forgedhp.com/about-me.html" />
     <meta property="og:type" content="website" />
 
     <!-- Twitter -->
@@ -71,10 +69,10 @@
 
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self' https://www.googletagmanager.com https://official.forgedhp.com https://cdnjs.cloudflare.com"
+      content="default-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://official.forgedhp.com https://cdnjs.cloudflare.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://official.forgedhp.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://official.forgedhp.com; frame-src https://official.forgedhp.com https://www.googletagmanager.com"
     />
 
-    <link rel="canonical" href="https://forgedhp.com" />
+    <link rel="canonical" href="https://forgedhp.com/about-me.html" />
     <link
       rel="icon"
       href="./assets/imgs/branding/favicon.ico"
@@ -104,6 +102,26 @@
       crossorigin
     />
     <title>About Me | Forged Human Performance</title>
+      <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://forgedhp.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "About Me",
+      "item": "https://forgedhp.com/about-me.html"
+    }
+  ]
+}
+    </script>
   </head>
   <body>
     <header>
@@ -113,7 +131,7 @@
             <img
               src="./assets/imgs/branding/whiteMainLogo.svg"
               alt="Forged HP Logo - Performance Coaching"
-            />
+            / decoding="async">
           </a>
         </div>
 
@@ -130,7 +148,7 @@
           >
         </div>
 
-        <button class="hamburger" id="hamburger">
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
           <i class="fas fa-bars"></i>
         </button>
       </section>
@@ -149,7 +167,7 @@
       <div class="about-container">
         <div class="about-content">
           <div class="about-text">
-            <h4 class="global-headline">MY JOURNEY</h4>
+            <h3 class="global-headline">MY JOURNEY</h3>
             <h2>Forging Human Potential</h2>
             <p>
               I’m Matt Virnau, a special operations veteran with over 10 years
@@ -162,12 +180,12 @@
               master’s degree in Kinesiology and Performance Psychology, I bring
               both real-world operational experience and academic expertise to
               helping others achieve their best. Forged Human Performance is
-              built on the belief that everyone—men and women alike—can harness
+              built on the belief that everyone, men and women alike, can harness
               the tools to not just meet but exceed their personal and
               professional goals. Whether you’re stepping into the gym for the
               first time or seeking to elevate your career, my mission is to
               guide and support you in forging a more formidable, resilient
-              version of yourself—ready to tackle any of life’s challenges.
+              version of yourself, ready to tackle any of life’s challenges.
             </p>
             <h4 class="bottom-spacing">
               Interested in learning how we can work together?
@@ -178,11 +196,10 @@
             >
           </div>
           <div class="about-image">
-            <img
-              src="./assets/imgs/backgrounds/mattVirnau4.jpg"
+            <picture><source srcset="assets/imgs/backgrounds/mattVirnau4.webp" type="image/webp" /><img src="./assets/imgs/backgrounds/mattVirnau4.jpg"
               alt="Matt Virnau - Founder of Forged Human Performance"
               class="profile-image"
-            />
+             width="3103" height="4656" loading="lazy" decoding="async" /></picture>
           </div>
         </div>
       </div>
@@ -196,7 +213,7 @@
             src="./assets/imgs/branding/whiteMainLogo.svg"
             alt="Forged HP Logo"
             class="footer-logo"
-          />
+          / decoding="async">
           <p class="footer-description">
             ForgedHP is a human performance company committed to forging
             mentally and physically stronger men and women.
@@ -205,7 +222,7 @@
 
         <!-- Column 2: Resources -->
         <div class="footer-column-2">
-          <h4 class="footer-subheading">Free Resources</h4>
+          <h3 class="footer-subheading">Free Resources</h3>
           <a href="./fat-loss-calculator.html" class="footer-link"
             >Fat Loss Calculator</a
           >
@@ -312,7 +329,7 @@
         </p>
       </div>
     </footer>
-    <script src="./js/main.js"></script>
+    <script defer src="./js/main.js"></script>
     <script>
       // Update copyright year
       document.getElementById("current-year").textContent =

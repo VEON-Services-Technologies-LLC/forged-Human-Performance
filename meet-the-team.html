@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta charset="UTF-8" />
     <!-- Google tag (gtag.js) -->
     <script
       async
@@ -29,8 +30,6 @@
         ]
       }
     </script>
-
-    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
@@ -90,6 +89,26 @@
     />
 
     <title>Meet the Team | Forged Human Performance</title>
+      <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://forgedhp.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Meet the Team",
+      "item": "https://forgedhp.com/meet-the-team.html"
+    }
+  ]
+}
+    </script>
   </head>
   <body>
     <header>
@@ -99,7 +118,7 @@
             <img
               src="./assets/imgs/branding/whiteMainLogo.svg"
               alt="Forged HP Logo - Performance Coaching"
-            />
+            / decoding="async">
           </a>
         </div>
         <div class="nav-options" id="navOptions">
@@ -114,7 +133,7 @@
             >JOIN FORGED PRO</a
           >
         </div>
-        <button class="hamburger" id="hamburger">
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
           <i class="fas fa-bars"></i>
         </button>
       </section>
@@ -139,10 +158,10 @@
     <!-- Team Intro -->
     <section class="team-intro">
       <div class="team-intro-container">
-        <h4 class="global-headline">WHO WE ARE</h4>
+        <h3 class="global-headline">WHO WE ARE</h3>
         <h2>A Team Forged in Excellence</h2>
         <p>
-          Every coach on this team has walked the path — through military
+          Every coach on this team has walked the path, through military
           service, elite athletics, and real-world performance challenges. We
           don't just coach theory. We live it.
         </p>
@@ -157,12 +176,11 @@
           <div class="flip-card" data-index="0">
             <div class="flip-card__inner">
               <div class="flip-card__front">
-                <img
-                  src="./assets/imgs/backgrounds/mattVirnau4.jpg"
+                <picture><source srcset="assets/imgs/backgrounds/mattVirnau4.webp" type="image/webp" /><img src="./assets/imgs/backgrounds/mattVirnau4.jpg"
                   alt="Matt Virnau - Founder &amp; Head Coach"
                   class="flip-card__img"
                   loading="eager"
-                />
+                 width="3103" height="4656" decoding="async" /></picture>
                 <div class="flip-card__front-overlay"></div>
                 <div class="flip-card__front-info">
                   <span class="flip-card__badge">Founder</span>
@@ -215,7 +233,7 @@
                   alt="Courtney Carreon - Human Performance Coach"
                   class="flip-card__img"
                   loading="lazy"
-                />
+                 width="647" height="906" decoding="async" />
                 <div class="flip-card__front-overlay"></div>
                 <div class="flip-card__front-info">
                   <span class="flip-card__badge">Coach</span>
@@ -263,12 +281,11 @@
           <div class="flip-card" data-index="2">
             <div class="flip-card__inner">
               <div class="flip-card__front">
-                <img
-                  src="./assets/imgs/boPatton.jpeg"
+                <picture><source srcset="assets/imgs/boPatton.webp" type="image/webp" /><img src="./assets/imgs/boPatton.jpeg"
                   alt="Bo Patton - Tactical Performance Coach"
                   class="flip-card__img"
                   loading="lazy"
-                />
+                 width="1280" height="1600" decoding="async" /></picture>
                 <div class="flip-card__front-overlay"></div>
                 <div class="flip-card__front-info">
                   <span class="flip-card__badge">Coach</span>
@@ -327,7 +344,7 @@
         <div class="value-item">
           <i class="fas fa-fire value-icon"></i>
           <h3>Intensity</h3>
-          <p>Every session, every rep, every conversation — full effort.</p>
+          <p>Every session, every rep, every conversation, full effort.</p>
         </div>
         <div class="value-item">
           <i class="fas fa-users value-icon"></i>
@@ -337,7 +354,7 @@
         <div class="value-item">
           <i class="fas fa-chart-line value-icon"></i>
           <h3>Results</h3>
-          <p>Measurable, sustainable transformation — not shortcuts.</p>
+          <p>Measurable, sustainable transformation, not shortcuts.</p>
         </div>
       </div>
     </section>
@@ -349,26 +366,29 @@
         <a href="./book-discovery-call.html" class="main-cta-primary"
           >BOOK A DISCOVERY CALL</a
         >
-        <p class="cta-note">Free 30-minute call — no commitment required.</p>
+        <p class="cta-note">Free 30-minute call, no commitment required.</p>
       </div>
     </section>
 
     <!-- Footer -->
     <footer class="site-footer">
       <div class="footer-container">
+        <!-- Column 1: Logo & Description -->
         <div class="footer-column">
           <img
             src="./assets/imgs/branding/whiteMainLogo.svg"
             alt="Forged HP Logo"
             class="footer-logo"
-          />
+          / decoding="async">
           <p class="footer-description">
             ForgedHP is a human performance company committed to forging
             mentally and physically stronger men and women.
           </p>
         </div>
+
+        <!-- Column 2: Resources -->
         <div class="footer-column-2">
-          <h4 class="footer-subheading">Free Resources</h4>
+          <h3 class="footer-subheading">Free Resources</h3>
           <a href="./fat-loss-calculator.html" class="footer-link"
             >Fat Loss Calculator</a
           >
@@ -385,8 +405,11 @@
             >Run Pace Calculator</a
           >
         </div>
+
+        <!-- Column 3: Social & Form -->
         <div class="footer-column-3">
           <h3 class="footer-heading">Stay Connected</h3>
+
           <form class="footer-form">
             <iframe
               src="https://official.forgedhp.com/widget/form/KtwglNEmRXzWCjBiDonO"
@@ -399,16 +422,21 @@
               id="inline-KtwglNEmRXzWCjBiDonO"
               data-layout="{'id':'INLINE'}"
               data-trigger-type="alwaysShow"
+              data-trigger-value=""
               data-activation-type="alwaysActivated"
+              data-activation-value=""
               data-deactivation-type="neverDeactivate"
+              data-deactivation-value=""
               data-form-name="Site's Footer Form"
               data-height="400"
+              data-layout-iframe-id="inline-KtwglNEmRXzWCjBiDonO"
               data-form-id="KtwglNEmRXzWCjBiDonO"
               title="Site's Footer Form"
             >
             </iframe>
             <script src="https://official.forgedhp.com/js/form_embed.js"></script>
           </form>
+
           <div class="social-links">
             <a
               href="https://www.facebook.com/ForgedHumanPerformance"
@@ -457,26 +485,17 @@
           </div>
         </div>
       </div>
+
       <div class="footer-bottom">
         <p class="copyright">
           &copy; Copyright ForgedHP <span id="current-year">2022</span> |
-          <a
-            href="/cdn-cgi/l/email-protection#6f020e1b1b2f09001d080a0b071f410c0002"
-            ><span
-              class="__cf_email__"
-              data-cfemail="c7aaa6b3b387a1a8b5a0a2a3afb7e9a4a8aa"
-              >[email&#160;protected]</span
-            ></a
-          >
+          <a href="mailto:matt@forgedhp.com">matt@forgedhp.com</a> |
+          <a href="./privacy-policy.html">Privacy Policy</a> |
+          <a href="./terms-of-service.html">Terms of Service</a>
         </p>
       </div>
     </footer>
-    <script src="./js/main.js"></script>
+    <script defer src="./js/main.js"></script>
     <script src="./js/meet-the-team.js" defer></script>
-    <script
-      data-cfasync="false"
-      src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
-    ></script>
-    <script src="./scripts/navbar.js"></script>
   </body>
 </html>

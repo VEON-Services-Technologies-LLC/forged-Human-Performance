@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta charset="UTF-8" />
     <!-- Google tag (gtag.js) -->
     <script
       async
@@ -29,8 +30,6 @@
         ]
       }
     </script>
-
-    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
@@ -50,7 +49,7 @@
       property="og:image"
       content="https://forgedhp.com/assets/imgs/backgrounds/darkMainLogo.svg?v=3"
     />
-    <meta property="og:url" content="https://forgedhp.com" />
+    <meta property="og:url" content="https://forgedhp.com/one-on-one-coaching.html" />
     <meta property="og:type" content="website" />
 
     <!-- Twitter -->
@@ -70,10 +69,10 @@
 
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self' https://www.googletagmanager.com https://official.forgedhp.com https://cdnjs.cloudflare.com"
+      content="default-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://official.forgedhp.com https://cdnjs.cloudflare.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://official.forgedhp.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://official.forgedhp.com; frame-src https://official.forgedhp.com https://www.googletagmanager.com"
     />
 
-    <link rel="canonical" href="https://forgedhp.com" />
+    <link rel="canonical" href="https://forgedhp.com/one-on-one-coaching.html" />
     <link
       rel="icon"
       href="./assets/imgs/branding/favicon.ico"
@@ -103,6 +102,90 @@
       crossorigin
     />
     <title>One-on-One Performance Coaching | Forged Human Performance</title>
+      <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://forgedhp.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "One-on-One Performance Coaching",
+      "item": "https://forgedhp.com/one-on-one-coaching.html"
+    }
+  ]
+}
+    </script>
+      <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What if my schedule is already packed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our coaching is designed to fit your schedule. We work with you to choose the frequency and timing of sessions so that your progress fits seamlessly into your life."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this only for elite athletes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. This is for anyone committed to reaching the next level, busy professionals, parents, and anyone striving to be stronger, sharper, and more resilient. You don't have to be perfect to start; you just have to be willing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the investment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ask yourself: What is the cost of staying stuck? Our one-on-one coaching is a premium service designed for maximum results, priced at $1,000/month. Our clients consistently report breakthrough gains in confidence, energy, and performance in every area of their lives."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I know if I'm a good fit for this coaching?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "This coaching is for individuals who are committed to making a significant change and are ready to be held accountable. If you have a clear desire to improve, are willing to challenge your current mindset, and are open to implementing new strategies, you are a great fit. The free discovery call is the perfect way to determine if we are the right partners for your journey."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the \"ongoing support\" between sessions look like?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your progress doesn't stop when our call ends. One-on-one coaching includes access to your coach via our communication app for check-ins, quick questions, and accountability. This ensures you have support when you face unexpected challenges and can celebrate wins in real-time, keeping your momentum going throughout the week."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is this different from other fitness or business coaching?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most coaching focuses on a single vertical, either your physical training or your professional life. We operate on the principle that you are a whole person, and your performance in one area directly impacts all others. By integrating mindset, fitness, nutrition, and recovery, we create a synergistic effect that elevates your capacity across the board, leading to more profound and sustainable results than a siloed approach ever could."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is The Forged Promise?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "I am so confident in this coaching process that I make you this promise: Commit fully to your personalized program for 90 days. If you've shown up to every session, executed the plan as designed, and still haven't made significant improvements, I will continue coaching you for FREE until you do. When you are all-in, so am I."
+      }
+    }
+  ]
+}
+    </script>
   </head>
   <body>
     <header>
@@ -112,7 +195,7 @@
             <img
               src="./assets/imgs/branding/whiteMainLogo.svg"
               alt="Forged HP Logo - Performance Coaching"
-            />
+            / decoding="async">
           </a>
         </div>
 
@@ -129,7 +212,7 @@
           >
         </div>
 
-        <button class="hamburger" id="hamburger">
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
           <i class="fas fa-bars"></i>
         </button>
       </section>
@@ -164,7 +247,7 @@
                 id="mainProductImage"
                 loading="eager"
                 fetchpriority="high"
-              />
+               width="1280" height="1024" decoding="async" />
             </div>
             <section class="pricing-guarantee-section">
               <div class="pricing-guarantee-card">
@@ -286,11 +369,15 @@
             </div>
 
             <div class="product-cta">
-              <a
-                href="https://official.forgedhp.com/widget/booking/ZDI3eYv1UepGg9B84qjx"
-                class="main-cta-primary shop-button"
-                >BOOK MY FREE DISCOVERY CALL</a
+              <button
+                type="button"
+                class="main-cta-primary shop-button cta-coming-soon"
+                disabled
+                aria-disabled="true"
+                tabindex="-1"
               >
+                Coming soon
+              </button>
             </div>
             <div>
               <h2>Your Path to Lasting Transformation</h2>
@@ -307,7 +394,7 @@
                 </li>
                 <li>
                   <strong>Step 2: Receive Your Personalized Blueprint:</strong>
-                  Based on our call, you’ll receive a custom-built plan—your
+                  Based on our call, you’ll receive a custom-built plan, your
                   roadmap to sustainable progress. This blueprint integrates all
                   four pillars and is designed specifically for your unique
                   needs.
@@ -351,7 +438,7 @@
             </div>
             <div class="faq-answer">
               <p>
-                No. This is for anyone committed to reaching the next level—busy
+                No. This is for anyone committed to reaching the next level, busy
                 professionals, parents, and anyone striving to be stronger,
                 sharper, and more resilient. You don't have to be perfect to
                 start; you just have to be willing.
@@ -420,7 +507,7 @@
             </div>
             <div class="faq-answer">
               <p>
-                Most coaching focuses on a single vertical—either your physical
+                Most coaching focuses on a single vertical, either your physical
                 training or your professional life. We operate on the principle
                 that you are a whole person, and your performance in one area
                 directly impacts all others. By integrating mindset, fitness,
@@ -461,12 +548,15 @@
             partner committed to your success, it's time to unlock it.
           </p>
           <br />
-          <a
-            href="https://official.forgedhp.com/widget/booking/ZDI3eYv1UepGg9B84qjx"
-            class="main-cta-primary"
-            target="_blank"
-            >BOOK MY FREE DISCOVERY CALL</a
+          <button
+            type="button"
+            class="main-cta-primary cta-coming-soon"
+            disabled
+            aria-disabled="true"
+            tabindex="-1"
           >
+            Coming soon
+          </button>
           <p class="cta-note">3 Month Commitment</p>
         </div>
       </section>
@@ -481,7 +571,7 @@
             src="./assets/imgs/branding/whiteMainLogo.svg"
             alt="Forged HP Logo"
             class="footer-logo"
-          />
+          / decoding="async">
           <p class="footer-description">
             ForgedHP is a human performance company committed to forging
             mentally and physically stronger men and women.
@@ -490,7 +580,7 @@
 
         <!-- Column 2: Resources -->
         <div class="footer-column-2">
-          <h4 class="footer-subheading">Free Resources</h4>
+          <h3 class="footer-subheading">Free Resources</h3>
           <a href="./fat-loss-calculator.html" class="footer-link"
             >Fat Loss Calculator</a
           >
@@ -591,12 +681,14 @@
       <div class="footer-bottom">
         <p class="copyright">
           &copy; Copyright ForgedHP <span id="current-year">2022</span> |
-          <a href="mailto:matt@forgedhp.com">matt@forgedhp.com</a>
+          <a href="mailto:matt@forgedhp.com">matt@forgedhp.com</a> |
+          <a href="./privacy-policy.html">Privacy Policy</a> |
+          <a href="./terms-of-service.html">Terms of Service</a>
         </p>
       </div>
     </footer>
 
-    <script src="./js/main.js"></script>
+    <script defer src="./js/main.js"></script>
     <script>
       // Product image gallery functionality
       document.addEventListener("DOMContentLoaded", function () {

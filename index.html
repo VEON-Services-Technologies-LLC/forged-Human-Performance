@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta charset="UTF-8" />
     <!-- Google tag (gtag.js) -->
     <script
       async
@@ -19,23 +20,70 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Forged Human Performance",
-        "url": "https://forgedhp.com",
-        "logo": "https://forgedhp.com/assets/imgs/branding/whiteMainLogo.svg",
-        "sameAs": [
-          "https://www.facebook.com/ForgedHumanPerformance",
-          "https://www.instagram.com/forged.hp/",
-          "https://www.youtube.com/@forgedhumanperformance44"
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://forgedhp.com/#organization",
+            "name": "Forged Human Performance",
+            "alternateName": "ForgedHP",
+            "url": "https://forgedhp.com",
+            "logo": "https://forgedhp.com/assets/imgs/branding/whiteMainLogo.svg",
+            "email": "matt@forgedhp.com",
+            "areaServed": {
+              "@type": "Country",
+              "name": "United States"
+            },
+            "description": "Forged Human Performance provides performance coaching in strength, nutrition, and mindset for men and women.",
+            "sameAs": [
+              "https://www.facebook.com/ForgedHumanPerformance",
+              "https://www.instagram.com/forged.hp/",
+              "https://www.youtube.com/@forgedhumanperformance44"
+            ]
+          },
+          {
+            "@type": "Service",
+            "name": "Forged Pro Membership",
+            "serviceType": "Performance coaching",
+            "provider": { "@id": "https://forgedhp.com/#organization" },
+            "url": "https://forgedhp.com/forged-pro-membership.html",
+            "description": "Live training tracks, mission-specific programs, in-app nutrition tracking, mindset courses, and a connected community."
+          },
+          {
+            "@type": "Service",
+            "name": "Personal Fitness and Nutrition Program",
+            "serviceType": "Fitness and nutrition coaching",
+            "provider": { "@id": "https://forgedhp.com/#organization" },
+            "url": "https://forgedhp.com/personal-fitness-and-nutrition.html",
+            "description": "A tailored fitness and nutrition plan with ongoing guidance, accountability, and support."
+          },
+          {
+            "@type": "Service",
+            "name": "One on One Performance Coaching",
+            "serviceType": "Performance coaching",
+            "provider": { "@id": "https://forgedhp.com/#organization" },
+            "url": "https://forgedhp.com/one-on-one-coaching.html",
+            "description": "A dedicated coach and a custom strategy for body, mind, and lifestyle."
+          },
+          {
+            "@type": "Service",
+            "name": "Youth Training",
+            "serviceType": "Youth performance training",
+            "provider": { "@id": "https://forgedhp.com/#organization" },
+            "url": "https://forgedhp.com/youth.html",
+            "description": "Youth Training Fundamentals (ages 7-11), Youth Training Learn to Train, and Youth Training Train to Perform (15+)."
+          }
         ]
       }
     </script>
-
-    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
       content="Forged Human Performance provides performance coaching to help you achieve peak mental and physical performance. Join our community or work with our expert coaches to unlock your potential."
+    />
+
+    <meta
+      name="keywords"
+      content="Forged Human Performance, performance coaching, Forged Pro membership, personal fitness, nutrition coaching, one on one performance coaching, youth training"
     />
 
     <!-- Facebook/WhatsApp/LinkedIn -->
@@ -71,7 +119,7 @@
 
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self' https://www.googletagmanager.com https://official.forgedhp.com https://cdnjs.cloudflare.com"
+      content="default-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://official.forgedhp.com https://cdnjs.cloudflare.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://official.forgedhp.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://official.forgedhp.com; frame-src https://official.forgedhp.com https://www.googletagmanager.com"
     />
 
     <link rel="canonical" href="https://forgedhp.com" />
@@ -88,13 +136,6 @@
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-    />
-    <link
-      rel="preload"
-      href="../fonts/AvenirLTStd-Light.otf"
-      as="font"
-      type="font/otf"
-      crossorigin
     />
     <link
       rel="preload"
@@ -131,6 +172,7 @@
       }
     </style>
     <title>Forged Human Performance</title>
+      <link rel="preload" href="./assets/imgs/backgrounds/heroBG.webp" as="image" type="image/webp" />
   </head>
   <body>
     <header>
@@ -140,7 +182,7 @@
             <img
               src="./assets/imgs/branding/whiteMainLogo.svg"
               alt="Forged HP Logo - Performance Coaching"
-            />
+            / decoding="async">
           </a>
         </div>
 
@@ -156,7 +198,7 @@
           >
         </div>
 
-        <button class="hamburger" id="hamburger">
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
           <i class="fas fa-bars"></i>
         </button>
       </section>
@@ -165,10 +207,10 @@
           <h1 class="heading-primary">
             Unlock Peak Performance, Become Your Best Self
           </h1>
-          <h4 class="sub-headline">
-            Transform yourself with performance coaching—so you can rise above
+          <h2 class="sub-headline">
+            Transform yourself with performance coaching, so you can rise above
             challenges and achieve your highest potential.
-          </h4>
+          </h2>
           <a href="./forged-pro-membership.html" class="main-cta-primary"
             >BECOME A PRO MEMBER</a
           >
@@ -186,10 +228,10 @@
         <h2 class="all-caps-style">
           Pursuing next level performance is tough when you try to go it alone.
         </h2>
-        <h4 class="global-headline">
+        <h3 class="global-headline">
           Without expert guidance, you risk falling into one of the 6 common
           roadblocks to peak performance.
-        </h4>
+        </h3>
       </div>
 
       <div class="benefits-container">
@@ -223,12 +265,14 @@
       <div class="section-cta">
         <h3>
           With Forged Human Performance, you'll get the tools, strategies, and
-          support to conquer these challenges—so you can unlock your best self
+          support to conquer these challenges, so you can unlock your best self
           in body and mind.
         </h3>
         <p>Ready to break through?</p>
-        <a href="./forged-pro-membership.html" class="main-cta-primary"
-          >LEARN MORE ABOUT FORGED PRO</a
+        <a
+          href="./forged-pro-membership.html?utm_source=website&utm_medium=homepage&utm_campaign=forged-pro&utm_content=roadblocks"
+          class="main-cta-primary"
+          >JOIN FORGED PRO</a
         >
       </div>
     </section>
@@ -237,35 +281,15 @@
         src="./assets/imgs/backgrounds/div1.webp"
         alt="Athlete training"
         class="divider-image"
-      />
+       width="1920" height="1080" loading="lazy" decoding="async" />
     </section>
     <section class="services-section" id="services">
       <div class="services-header">
         <h2 class="all-caps-style">HERE’S HOW WE CAN WORK TOGETHER</h2>
-        <h4 class="global-headline">Let’s Get Started!</h4>
+        <h3 class="global-headline">Let’s Get Started!</h3>
       </div>
 
       <div class="services-grid">
-        <!-- Elevate Challenge -->
-        <div class="service-card">
-          <div class="service-card-content">
-            <div class="service-card-title">
-              <span>Elevate 6-Week Challenge</span>
-              <span class="service-card-price">FREE</span>
-            </div>
-            <p class="service-card-description">
-              Kickstart your transformation with our free Elevate 6-Week
-              Challenge. Build sustainable habits in movement, nutrition,
-              hydration, recovery, and mindset to elevate your health and
-              fitness.
-            </p>
-            <div class="service-card-cta-container">
-              <a href="./elevate.html" class="service-card-cta">JOIN ELEVATE</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Forged Pro Membership -->
         <div class="service-card">
           <div class="service-card-content">
             <div class="service-card-title">
@@ -279,36 +303,15 @@
               anywhere.
             </p>
             <div class="service-card-cta-container">
-              <a href="./forged-pro-membership.html" class="service-card-cta"
+              <a
+                href="./forged-pro-membership.html?utm_source=website&utm_medium=homepage&utm_campaign=forged-pro&utm_content=services"
+                class="service-card-cta"
                 >GO FORGED PRO</a
               >
             </div>
           </div>
         </div>
 
-        <!-- Card 2 -->
-        <!-- <div class="service-card">
-          <div class="service-card-content">
-            <div class="service-card-title">
-              <span>60-Minute 1 on 1 Session</span>
-              <span class="service-card-price">$100/session</span>
-            </div>
-            <p class="service-card-description">
-              Meet virtually or in-person for a focused hour with a performance
-              coach. Get personalized support for your unique challenges and
-              goals, with immediate feedback and actionable strategies.
-            </p>
-            <div class="service-card-cta-container">
-              <a
-                href="#"
-                class="service-card-cta all-caps-style check-availability-btn"
-                >CHECK AVAILABILITY
-              </a>
-            </div>
-          </div>
-        </div> -->
-
-        <!-- Personal Fitness & Nutrition Program -->
         <div class="service-card">
           <div class="service-card-content">
             <div class="service-card-title">
@@ -322,7 +325,7 @@
             </p>
             <div class="service-card-cta-container">
               <a
-                href="./personal-fitness-and-nutrition.html"
+                href="./personal-fitness-and-nutrition.html?utm_source=website&utm_medium=homepage&utm_campaign=personal-fitness&utm_content=services"
                 class="service-card-cta"
                 >LEARN MORE</a
               >
@@ -330,7 +333,6 @@
           </div>
         </div>
 
-        <!-- One on One Performance Coaching -->
         <div class="service-card">
           <div class="service-card-content">
             <div class="service-card-title">
@@ -344,49 +346,32 @@
               performance levels you never imagined.
             </p>
             <div class="service-card-cta-container">
-              <a href="./one-on-one-coaching.html" class="service-card-cta"
+              <a
+                href="./one-on-one-coaching.html?utm_source=website&utm_medium=homepage&utm_campaign=one-on-one&utm_content=services"
+                class="service-card-cta"
                 >LEARN MORE</a
               >
             </div>
           </div>
         </div>
+      </div>
 
-        <!-- DYI Mastering the Mind Course -->
-        <div class="service-card callout">
+      <div class="services-youth">
+        <div class="service-card">
           <div class="service-card-content">
             <div class="service-card-title">
-              <span>DIY Mastering the Mind Course</span>
-              <span class="service-card-price">$500</span>
+              <span>Youth Training</span>
             </div>
             <p class="service-card-description">
-              Build mental toughness at your own pace with proven mindset tools
-              and strategies for greater resilience, focus, and confidence.
-            </p>
-            <div class="service-card-cta-container">
-              <a href="./diy-forged.html" class="service-card-cta"
-                >LEARN MORE</a
-              >
-            </div>
-          </div>
-        </div>
-
-        <!-- Mastering the Mind Small Group -->
-        <div class="service-card callout">
-          <div class="service-card-content">
-            <div class="service-card-title">
-              <span>Mastering the Mind Small Group</span>
-              <span class="service-card-price">$500/mo</span>
-            </div>
-            <p class="service-card-description">
-              Join a small group for guided mindset coaching, accountability,
-              and support as you build resilience and achieve your goals
-              together.
+              Forged Human Performance offers three youth training programs:
+              Youth Training Fundamentals (ages 7–11), Youth Training Learn to
+              Train, and Youth Training Train to Perform (15+).
             </p>
             <div class="service-card-cta-container">
               <a
-                href="./mastering-the-mind-small-group.html"
+                href="./youth.html?utm_source=website&utm_medium=homepage&utm_campaign=youth&utm_content=services"
                 class="service-card-cta"
-                >LEARN MORE</a
+                >VIEW YOUTH PROGRAMS</a
               >
             </div>
           </div>
@@ -441,7 +426,7 @@
         src="./assets/imgs/backgrounds/div5.jpg"
         alt="Athlete training"
         class="divider-image"
-      />
+       width="1920" height="1080" loading="lazy" decoding="async" />
     </section>
     <section class="testimonials-section">
       <div class="testimonials-header">
@@ -450,7 +435,6 @@
 
       <div class="testimonials-slider">
         <div class="testimonials-track" id="testimonialsTrack">
-          <!-- Testimonial 1 -->
           <div class="testimonial-card">
             <p class="testimonial-quote">
               As an entrepreneur, working with ForgedHP helped me clarify my
@@ -459,7 +443,6 @@
             <p class="testimonial-author">- Mike, Entrepreneur</p>
           </div>
 
-          <!-- Testimonial 2 -->
           <div class="testimonial-card">
             <p class="testimonial-quote">
               The mindset tools I learned as a collegiate athlete with ForgedHP
@@ -469,35 +452,6 @@
             <p class="testimonial-author">- Jordan, NCAA Student-Athlete</p>
           </div>
 
-          <!-- Testimonial 3 -->
-          <div class="testimonial-card">
-            <p class="testimonial-quote">
-              As a teacher, the coaching I received improved my stress
-              management and made me a more effective leader for my students.
-            </p>
-            <p class="testimonial-author">– Lori, Grammar School Teacher</p>
-          </div>
-
-          <!-- Testimonial 4 -->
-          <div class="testimonial-card">
-            <p class="testimonial-quote">
-              The small group mastermind kept me accountable and pushed me to
-              exceed my sales goals quarter after quarter.
-            </p>
-            <p class="testimonial-author">– Ashley, Sales Professional</p>
-          </div>
-
-          <!-- Testimonial 5 -->
-          <div class="testimonial-card">
-            <p class="testimonial-quote">
-              Our leadership team's workshop with ForgedHP transformed how we
-              communicate and collaborate-our team performance has never been
-              higher.
-            </p>
-            <p class="testimonial-author">– Frank, Corporate Team Leader</p>
-          </div>
-
-          <!-- Testimonial 6 -->
           <div class="testimonial-card">
             <p class="testimonial-quote">
               After years in healthcare, ForgedHP's coaching helped me manage
@@ -507,17 +461,6 @@
             <p class="testimonial-author">– Cheryl, Healthcare Professional</p>
           </div>
 
-          <!-- Testimonial 7 -->
-          <div class="testimonial-card">
-            <p class="testimonial-quote">
-              As a small business owner, the personalized coaching gave me the
-              structure and mindset I needed to navigate challenges and grow my
-              company.
-            </p>
-            <p class="testimonial-author">– Mark, Small Business Owner</p>
-          </div>
-
-          <!-- Testimonial 8 -->
           <div class="testimonial-card">
             <p class="testimonial-quote">
               ForgedHP's approach to mental and physical readiness gave me the
@@ -537,12 +480,12 @@
     <section class="process-section">
       <div class="process-header">
         <h2 class="all-caps-style">Your Path to Peak Performance</h2>
-        <h4>
+        <h3>
           With years of experience coaching driven individuals and teams, and a
           proven system for building mental and physical resilience. We'll
-          empower you to unlock your full potential — so you can lead yourself
+          empower you to unlock your full potential, so you can lead yourself
           and others with confidence, energy, and purpose.
-        </h4>
+        </h3>
       </div>
 
       <div class="process-steps">
@@ -588,7 +531,7 @@
           <p class="step-description">
             <strong>“Get the Tools. Own the Process.”</strong><br />
             Download our training app to unlock our full library of workout
-            programs, nutrition guidance, and powerful performance resources —
+            programs, nutrition guidance, and powerful performance resources, 
             all at your fingertips.
           </p>
         </div>
@@ -619,7 +562,9 @@
 
       <div class="process-cta">
         <p>Ready to start your transformation?</p>
-        <a href="./forged-pro-membership.html" class="main-cta-primary"
+        <a
+          href="./forged-pro-membership.html?utm_source=website&utm_medium=homepage&utm_campaign=forged-pro&utm_content=path"
+          class="main-cta-primary"
           >JOIN FORGED PRO</a
         >
       </div>
@@ -629,139 +574,36 @@
         src="./assets/imgs/backgrounds/div3.webp"
         alt="Athlete training"
         class="divider-image"
-      />
+       width="1920" height="1080" loading="lazy" decoding="async" />
     </section>
     <section class="text-section">
       <div class="text-content">
         <h2 class="all-caps-style">
           Reaching your highest level of performance isn't easy
         </h2>
-        <h3>You don't have to do it all on your own.</h3>
         <div class="text-body">
           <p>
-            The truth is, even the most driven individuals face setbacks,
-            self-doubt, and plateaus that can feel impossible to overcome
-            without the right support. You might be putting in the hours,
-            reading all the books, and pushing your limits, but still find
-            yourself stuck, frustrated, or unsure of what to do next.
-          </p>
-          <p>You don't have to keep spinning your wheels.</p>
-          <p>
-            At Forged Human Performance, we understand the challenges that come
-            with striving for greatness—whether you're an athlete, a leader, or
-            someone simply committed to personal growth. Our proven coaching
-            methods are designed to help you break through barriers, build
-            unshakable mental toughness, and develop the resilience needed to
-            thrive in every area of your life.
+            Forged Human Performance is a performance coaching company, based in
+            the United States, for men and women who want to build strength,
+            nutrition habits, and mindset.
           </p>
           <p>
-            Imagine what you could achieve with a coach in your corner—someone
-            who's walked this path, who knows how to unlock your full potential,
-            and who's committed to your success every step of the way. From
-            mastering your mindset to optimizing your body, nutrition, and
-            recovery, we're here to give you the strategies, accountability, and
-            community you need to become the best version of yourself.
+            Coaching serves athletes, leaders, and anyone committed to personal
+            growth and the pursuit of peak performance.
           </p>
           <p>
-            Don't let another day go by feeling stuck or overwhelmed. The path
-            to peak performance is closer than you think—all it takes is the
-            courage to take that first step.
+            You do not have to do it alone. Join Forged Pro for training,
+            nutrition guidance, and a community that supports consistent progress.
           </p>
         </div>
         <div class="text-cta">
-          <p class="cta-question">
-            <strong
-              >Still have questions or want to take your results even further?
-              Book your Free Discovery Call today and let’s create your path to
-              peak performance — together.</strong
-            >
-          </p>
-          <a href="./book-discovery-call.html" class="main-cta-primary"
-            >BOOK A DISCOVERY CALL</a
-          >
-        </div>
-      </div>
-    </section>
-    <section class="lead-magnet-section">
-      <div class="lead-magnet-card">
-        <h2 class="all-caps-style">
-          Join our <strong class="free">FREE</strong> 6-Week Elevate Challenge
-          Now!
-        </h2>
-        <p class="lead-text">
-          Looking for support, guidance, and access to powerful resources — but
-          not quite ready to commit to the full Forged Pro Membership? You can
-          still join the ForgedHP Community for
-          <strong class="orange-forged">FREE</strong> and take your first step
-          toward lasting transformation. Inside, you’ll connect with like-minded
-          individuals, tap into expert tips, and build the habits that drive
-          real progress. When you’re ready for the next level, Forged Pro will
-          be here with complete access to all our programs and training tools.
-          Until then, step in and start building the foundation for your future
-          success.
-        </p>
-
-        <div class="benefits-lists">
-          <p class="benefits-titles">What You'll Get:</p>
-          <ul>
-            <li>
-              <svg viewBox="0 0 24 24" fill="#D49829">
-                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg
-              ><strong>The ForgedHP Blueprint:</strong> actionable workout
-              templates plus nutrition, mindset, and recovery guidance you can
-              apply immediately.
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="#D49829">
-                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg
-              ><strong>Path to Performance:</strong> a step by step starter
-              guide to tracking calories, fueling smarter, and building habits
-              that stick.
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="#D49829">
-                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg
-              ><strong>Forged Elevate 6 Week Challenge:</strong> a focused
-              program to jump start results with structure, accountability, and
-              measurable progress.
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="#D49829">
-                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg
-              ><strong>Community and Coaching Support:</strong> connect with
-              driven peers and get expert guidance to keep momentum and clarity.
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="#D49829">
-                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg
-              ><strong>A Clear Roadmap to Peak Performance:</strong> simple
-              weekly actions, tools, and checklists so progress feels achievable
-              from day one.
-            </li>
-          </ul>
-        </div>
-
-        <div class="cta-container">
           <a
-            href="https://app.forgedhp.com/activate/free?legacyFreeFormId=ApHO0iRtei"
+            href="./forged-pro-membership.html?utm_source=website&utm_medium=homepage&utm_campaign=forged-pro&utm_content=closing"
             class="main-cta-primary"
-            target="_self"
-            >Join the 6-Week Elevate Challenge</a
+            >JOIN FORGED PRO</a
           >
-          <!-- <button id="blueprint-cta" class="main-cta-primary">
-            Join the FREE ForgedHP Community
-          </button>
-          <script src="https://official.forgedhp.com/js/form_embed.js"></script> -->
-          <p class="guarantee-text">100% Free - No Credit Card Required</p>
         </div>
       </div>
-    </section>
-    <section class="divider-section">
-      <img
-        src="./assets/imgs/backgrounds/div4 (1).webp"
-        alt="Athlete training"
-        class="divider-image"
-      />
     </section>
     <footer class="site-footer">
       <div class="footer-container">
@@ -771,7 +613,7 @@
             src="./assets/imgs/branding/whiteMainLogo.svg"
             alt="Forged HP Logo"
             class="footer-logo"
-          />
+          / decoding="async">
           <p class="footer-description">
             ForgedHP is a human performance company committed to forging
             mentally and physically stronger men and women.
@@ -780,7 +622,7 @@
 
         <!-- Column 2: Resources -->
         <div class="footer-column-2">
-          <h4 class="footer-subheading">Free Resources</h4>
+          <h3 class="footer-subheading">Free Resources</h3>
           <a href="./fat-loss-calculator.html" class="footer-link"
             >Fat Loss Calculator</a
           >
@@ -888,105 +730,5 @@
       </div>
     </footer>
     <script defer src="./js/main.js"></script>
-    <script>
-      document.addEventListener("DOMContentLoaded", function () {
-        const blueprintCTA = document.getElementById("blueprint-cta");
-        const popupContainer = document.getElementById("form-popup-container");
-        const overlay = document.querySelector(".form-popup-overlay");
-        const closeBtn = document.querySelector(".close-popup-btn");
-
-        if (blueprintCTA) {
-          blueprintCTA.addEventListener("click", function (e) {
-            e.preventDefault();
-            popupContainer.style.display = "block";
-            document.body.style.overflow = "hidden"; // Prevent scrolling
-          });
-        }
-
-        // Close functionality
-        function closePopup() {
-          popupContainer.style.display = "none";
-          document.body.style.overflow = "auto";
-        }
-
-        if (overlay) overlay.addEventListener("click", closePopup);
-        if (closeBtn) closeBtn.addEventListener("click", closePopup);
-      });
-    </script>
-    <!-- Lead Magnet Popup Container -->
-    <div id="form-popup-container" style="display: none">
-      <div class="form-popup-overlay"></div>
-      <div class="form-popup-wrapper">
-        <div class="form-container">
-          <iframe
-            src="https://official.forgedhp.com/widget/form/BRPsMNTSLgz8K1le2mmx"
-            style="width: 100%; border: none; border-radius: 3px"
-            id="lead-magnet-iframe"
-            title="Free Blueprint Site Form"
-          ></iframe>
-        </div>
-        <button class="close-popup-btn" aria-label="Close form">&times;</button>
-      </div>
-    </div>
-    <!-- 60-Min Session Popup Container -->
-    <!-- <div id="session-popup-container" style="display: none">
-      <div class="session-popup-overlay"></div>
-      <div class="session-popup-wrapper">
-        <div class="session-form-container">
-          <iframe
-            src="https://official.forgedhp.com/widget/form/1llx6DlRXPggB0JLofcR"
-            style="width: 100%; border: none; border-radius: 3px"
-            id="session-availability-iframe"
-            title="60 Min 1on1 Session Availability"
-          ></iframe>
-        </div>
-        <button class="close-session-popup-btn" aria-label="Close form">
-          &times;
-        </button>
-      </div>
-    </div> -->
-    <script src="https://official.forgedhp.com/js/form_embed.js"></script>
-    <script defer src="https://official.forgedhp.com/js/form_embed.js"></script>
-    <script>
-      document.addEventListener("DOMContentLoaded", function () {
-        const blueprintCTA = document.getElementById("blueprint-cta");
-        const popupContainer = document.getElementById("form-popup-container");
-        const overlay = document.querySelector(".form-popup-overlay");
-        const closeBtn = document.querySelector(".close-popup-btn");
-
-        if (blueprintCTA) {
-          blueprintCTA.addEventListener("click", function (e) {
-            e.preventDefault();
-            popupContainer.style.display = "block";
-            document.body.style.overflow = "hidden";
-            // Add a class to prevent scrolling on iOS
-            document.body.classList.add("no-scroll");
-
-            // Force iframe to reload to ensure proper sizing
-            const iframe = document.querySelector(".form-popup-wrapper iframe");
-            if (iframe) {
-              iframe.src = iframe.src;
-            }
-          });
-        }
-
-        // Close functionality
-        function closePopup() {
-          popupContainer.style.display = "none";
-          document.body.style.overflow = "auto";
-          document.body.classList.remove("no-scroll");
-        }
-
-        if (overlay) overlay.addEventListener("click", closePopup);
-        if (closeBtn) closeBtn.addEventListener("click", closePopup);
-
-        // Close when pressing Escape key
-        document.addEventListener("keydown", function (e) {
-          if (e.key === "Escape") {
-            closePopup();
-          }
-        });
-      });
-    </script>
   </body>
 </html>
